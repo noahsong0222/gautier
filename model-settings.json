@@ -1,0 +1,15 @@
+{
+  "provider": "ollama",
+  "host": "http://localhost:11434",
+  "model": "qwen2.5:14b",
+  "options": {
+    "temperature": 0.5,
+    "top_p": 0.9,
+    "num_ctx": 8192
+  },
+  "fallback": {
+    "provider": "anthropic",
+    "model": "claude-opus-4-8",
+    "note": "Used only if the local Ollama host is unreachable."
+  }
+}
